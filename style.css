@@ -1,4 +1,4 @@
-/* Couleurs du jardin Majorelle : bleu cobalt, jaune citron, terre de Marrakech. */
+/* Bleu cobalt, jaune citron et terre cuite. */
 :root{
   color-scheme:light dark;
   --bg:light-dark(#ffffff,#0d1030);
@@ -11,25 +11,8 @@
   --pale-bg:light-dark(#fff3bf,#1a1f52);
   --chat-bg:light-dark(#2733c4,#181f86);
 
-  --citron:#ffd83d;--citron-lo:#e3b41f;
+  --citron:#ffd83d;
   --frame:light-dark(#4450e4,#2a33ab);
-  --floor:light-dark(#1c2699,#10155c);
-  --shade:light-dark(#141c78,#0a0e42);
-  --sky1:light-dark(#f7a17d,#1d2466);
-  --sky2:light-dark(#ffe1ac,#7a4c86);
-  --sun:light-dark(#fff4cf,#f4f1e2);
-  --atlas-far:light-dark(#c58fa6,#4d4286);
-  --atlas-near:light-dark(#9c6289,#372f6c);
-  --snow:light-dark(#fff6ec,#c9cbee);
-  --palm-far:light-dark(#4f8a6b,#1f4a4a);
-  --palm:light-dark(#1f6b4f,#1d5c4a);
-  --palm-hi:light-dark(#58a07c,#3a8468);
-  --trunk:light-dark(#7c4630,#4d2d33);
-  --faience:#1fa3a0;
-  --clay:light-dark(#d06a45,#8c4540);
-  --clay-hi:light-dark(#e88a60,#a9574a);
-  --clay-lo:light-dark(#b4532f,#6f3438);
-  --clay-deep:light-dark(#7f3520,#47212b);
 }
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
@@ -51,7 +34,7 @@ img{display:block;max-width:100%;height:auto}
 code{font:600 16px/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
 
 /* Accueil */
-.hero{background:var(--blue);color:#fff;padding-block:18px 0;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:4vw}
+.hero{overflow:clip;background:var(--blue);color:#fff;padding-block:18px 0;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:4vw}
 nav{grid-column:1/-1;display:flex;flex-wrap:wrap;column-gap:26px}
 nav a{color:#fff;text-decoration:none;font-weight:500;padding-block:9px}
 nav a:hover{text-decoration:underline}
@@ -63,7 +46,7 @@ nav a:hover{text-decoration:underline}
 .btn.line{background:none;color:#fff;border-color:#fff}
 .btn.line:hover{background:#fff;color:#15183f}
 .hero :focus-visible,footer :focus-visible{outline-color:#fff}
-.scene{display:block;width:100%;max-height:78vh;align-self:end;overflow:visible}
+.portrait{width:min(calc(100% - 44px),430px,62vh);aspect-ratio:4/5;object-fit:cover;object-position:50% 100%;align-self:end;justify-self:center;margin-top:34px;border:10px solid var(--citron);border-bottom:0;border-radius:999px 999px 0 0;box-shadow:0 0 0 22px var(--frame)}
 
 /* Projets */
 .meta{color:var(--soft);font-weight:500;margin-top:6px}
@@ -130,7 +113,7 @@ footer a{color:#fff}
 @media(max-width:640px){
   .hero{grid-template-columns:minmax(0,1fr)}
   .intro{padding-block:26px 30px}
-  .scene{max-height:none;width:min(100%,420px);justify-self:center}
+  .portrait{width:min(calc(100% - 44px),320px);margin-top:26px}
   nav{column-gap:20px}
   .chat li,.list li,.skills div{grid-template-columns:minmax(0,1fr)}
   .chat li{gap:14px}
