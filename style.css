@@ -80,6 +80,7 @@ article.side{margin-top:clamp(56px,7vw,104px)}
 .flip{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
 .flip figure{order:2}
 .side img{width:100%;border-radius:8px;border:1px solid var(--rule)}
+.nb{white-space:nowrap}
 figcaption{color:var(--soft);font-size:15px;line-height:1.45;margin-top:12px}
 .text dl{display:flex;flex-wrap:wrap;gap:16px 36px}
 .text dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;flex:1 1 150px}
