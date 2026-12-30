@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <title>Souhaib Madhour</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2733c4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181f86" media="(prefers-color-scheme: dark)">
+<script>document.documentElement.classList.add('js')</script>
 <meta name="description" content="Souhaib Madhour, élève ingénieur en IA et Data Science à Marrakech. Agents LLM, RAG, machine learning et Big Data : projets, stages et compétences.">
 <meta property="og:title" content="Souhaib Madhour, IA et Data Science">
 <meta property="og:description" content="Agents LLM, systèmes RAG et pipelines de machine learning.">
@@ -16,15 +19,19 @@
 </head>
 <body>
 
-<header class="hero band">
-  <nav aria-label="Navigation principale">
+<nav class="bar band" aria-label="Navigation principale">
+  <a class="mark" href="#accueil" aria-label="Retour en haut">SM</a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="liens">Menu</button>
+  <div id="liens">
     <a href="#projets">Projets</a>
     <a href="#experience">Expérience</a>
     <a href="#competences">Compétences</a>
     <a href="#formation">Formation</a>
     <a href="#contact">Contact</a>
-  </nav>
+  </div>
+</nav>
 
+<header id="accueil" class="hero band">
   <div class="intro">
     <h1>Souhaib Madhour</h1>
     <p class="lead">Élève ingénieur en IA et Data Science à l'EMSI Marrakech. Je construis des agents LLM, des systèmes RAG et des pipelines de machine learning, de la donnée à la mise en production.</p>
@@ -45,7 +52,7 @@
     <div class="text">
       <h3>Brain Agent</h3>
       <p class="meta">Stage chez Brain Gen Technologies, juillet et août 2026</p>
-      <p>Un agent commercial sur WhatsApp pour les e-commerçants marocains. Il lit la question du client en français, en anglais, en arabe ou en darija, cherche dans le vrai catalogue, enregistre le prospect et passe la main à un humain quand il le faut.</p>
+      <p>Un agent commercial sur WhatsApp pour les <span class="nb">e-commerçants</span> marocains. Il lit la question du client en français, en anglais, en arabe ou en darija, cherche dans le vrai catalogue, enregistre le prospect et passe la main à un humain quand il le faut.</p>
       <ul>
         <li>Recherche hybride&nbsp;: full-text PostgreSQL et similarité vectorielle (pgvector), avec des embeddings calculés en local sous ONNX Runtime.</li>
         <li>Photos de produits comprises grâce à l'entrée vision du LLM.</li>
@@ -59,7 +66,7 @@
       <ol>
         <li>
           <div class="bubbles">
-            <p class="in">Salam, bch7al had sberdila lke7la f 42?</p>
+            <p class="in">Salam, bch7al had sberdila lke7la f&nbsp;42?</p>
             <p class="out" lang="ar" dir="rtl">وعليكم السلام! الحذاء الرياضي الأسود متوفر بمقاس 42 بسعر 349 درهمًا.</p>
           </div>
           <div class="call"><code>search_catalog</code><p>Le client demande le prix en darija. L'agent interroge le catalogue avant de répondre.</p></div>
@@ -84,8 +91,13 @@
   </article>
 
   <article class="side">
-    <figure>
+    <figure class="assistant">
       <img src="img/assistant-chat.webp" width="1400" height="813" loading="lazy" alt="Interface de l'assistant&nbsp;: une question sur les frais d'inscription, la réponse et sa source citée">
+      <div class="extrait">
+        <p class="in">Quels sont les frais d'inscription annuels à l'EMSI&nbsp;?</p>
+        <p class="out">Les frais d'inscription annuels à l'EMSI sont de 3 000 Dh, que ce soit pour le cycle préparatoire (première et deuxième année) ou pour le cycle ingénieur (troisième, quatrième et cinquième année).</p>
+        <p class="src"><strong>Source</strong> frais-et-financement.txt, pertinence 85&nbsp;%</p>
+      </div>
     </figure>
     <div class="text">
       <h3>Smart University Assistant</h3>
@@ -102,7 +114,10 @@
 
   <article class="side flip">
     <figure>
-      <img src="img/sentiment-fil.webp" width="1400" height="1004" loading="lazy" alt="Fil de messages en direct, chacun classé positif ou négatif avec un niveau de confiance">
+      <picture>
+        <source media="(max-width:600px)" srcset="img/sentiment-fil-mobile.webp" width="1000" height="682">
+        <img src="img/sentiment-fil.webp" width="1400" height="1004" loading="lazy" alt="Fil de messages en direct, chacun classé positif ou négatif avec un niveau de confiance">
+      </picture>
     </figure>
     <div class="text">
       <h3>Sentiment Analytics</h3>
@@ -119,7 +134,10 @@
 
   <article class="side">
     <figure>
-      <img src="img/carte-attractivite.webp" width="1323" height="838" loading="lazy" alt="Carte de la région Casablanca-Settat&nbsp;: les zones les plus denses et attractives se concentrent à Casablanca">
+      <picture>
+        <source media="(max-width:600px)" srcset="img/carte-attractivite-mobile.webp" width="1000" height="627">
+        <img src="img/carte-attractivite.webp" width="1323" height="838" loading="lazy" alt="Carte de la région Casablanca-Settat&nbsp;: les zones les plus denses et attractives se concentrent à Casablanca">
+      </picture>
       <figcaption>Densité (taille) et attractivité (du rouge au vert) autour de Casablanca. Fond © OpenStreetMap contributors © CARTO</figcaption>
     </figure>
     <div class="text">
@@ -202,9 +220,19 @@
 
 <footer id="contact" class="band">
   <h2>Contact</h2>
-  <p class="mail"><a href="mailto:souhaibmadhour@gmail.com">souhaibmadhour<wbr>@gmail.com</a></p>
+  <p class="mail"><a href="mailto:souhaibmadhour@gmail.com">souhaibmadhour@gmail.com</a></p>
   <p>Marrakech, Maroc. Tout mon code est sur <a href="https://github.com/SouhaibMAD">github.com/SouhaibMAD</a>.</p>
 </footer>
 
+<script>
+{
+  const b=document.getElementById('menu'),l=document.getElementById('liens');
+  const set=o=>{b.setAttribute('aria-expanded',o);b.textContent=o?'Fermer':'Menu';l.classList.toggle('open',o)};
+  b.addEventListener('click',()=>set(b.getAttribute('aria-expanded')!=='true'));
+  l.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+  document.addEventListener('click',e=>{if(!e.target.closest('.bar'))set(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){set(false);b.focus()}});
+}
+</script>
 </body>
 </html>
