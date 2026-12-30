@@ -1,0 +1,139 @@
+/* Couleurs du jardin Majorelle : bleu cobalt, jaune citron, terre de Marrakech. */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0d1030);
+  --ink:light-dark(#15183f,#eceefb);
+  --soft:light-dark(#4b4f78,#b3b8de);
+  --rule:light-dark(#d5d8ee,#2d3269);
+  --link:light-dark(#2733c4,#a9b3ff);
+  --blue:light-dark(#2733c4,#181f86);
+  --clay-bg:light-dark(#f7c9b1,#4a2433);
+  --pale-bg:light-dark(#fff3bf,#1a1f52);
+  --chat-bg:light-dark(#2733c4,#181f86);
+
+  --citron:#ffd83d;--citron-lo:#e3b41f;
+  --frame:light-dark(#4450e4,#2a33ab);
+  --floor:light-dark(#1c2699,#10155c);
+  --shade:light-dark(#141c78,#0a0e42);
+  --sky1:light-dark(#f7a17d,#1d2466);
+  --sky2:light-dark(#ffe1ac,#7a4c86);
+  --sun:light-dark(#fff4cf,#f4f1e2);
+  --atlas-far:light-dark(#c58fa6,#4d4286);
+  --atlas-near:light-dark(#9c6289,#372f6c);
+  --snow:light-dark(#fff6ec,#c9cbee);
+  --palm-far:light-dark(#4f8a6b,#1f4a4a);
+  --palm:light-dark(#1f6b4f,#1d5c4a);
+  --palm-hi:light-dark(#58a07c,#3a8468);
+  --trunk:light-dark(#7c4630,#4d2d33);
+  --faience:#1fa3a0;
+  --clay:light-dark(#d06a45,#8c4540);
+  --clay-hi:light-dark(#e88a60,#a9574a);
+  --clay-lo:light-dark(#b4532f,#6f3438);
+  --clay-deep:light-dark(#7f3520,#47212b);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px,(100vw - 1240px)/2)}
+h1,h2,h3{font-family:"Reem Kufi",Figtree,system-ui,sans-serif;word-spacing:.14em;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,6vw,76px);font-weight:600}
+h2{font-size:clamp(34px,4vw,48px);font-weight:600;margin-bottom:clamp(24px,3vw,40px)}
+h3{font-size:clamp(24px,2.4vw,31px);font-weight:600}
+p,ul,ol,dl,figure{margin:0}
+p{max-width:66ch}
+a{color:var(--link);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--citron);outline-offset:3px;border-radius:3px}
+img{display:block;max-width:100%;height:auto}
+code{font:600 16px/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+
+/* Accueil */
+.hero{background:var(--blue);color:#fff;padding-block:18px 0;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:4vw}
+nav{grid-column:1/-1;display:flex;flex-wrap:wrap;column-gap:26px}
+nav a{color:#fff;text-decoration:none;font-weight:500;padding-block:9px}
+nav a:hover{text-decoration:underline}
+.intro{align-self:center;padding-block:32px 72px}
+.lead{font-size:clamp(18px,1.6vw,21px);max-width:34em;margin-top:22px}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:6px;background:var(--citron);color:#15183f;font-weight:600;text-decoration:none;border:2px solid var(--citron)}
+.btn:hover{background:#fff;border-color:#fff}
+.btn.line{background:none;color:#fff;border-color:#fff}
+.btn.line:hover{background:#fff;color:#15183f}
+.hero :focus-visible,footer :focus-visible{outline-color:#fff}
+.scene{display:block;width:100%;max-height:78vh;align-self:end;overflow:visible}
+
+/* Projets */
+.meta{color:var(--soft);font-weight:500;margin-top:6px}
+.text>*+*{margin-top:16px}
+.text>.meta{margin-top:6px}
+.text ul,.jobs ul{padding-left:1.1em}
+li+li{margin-top:8px}
+li::marker{color:var(--link)}
+.tech{color:var(--soft);font-size:16px}
+.agent,.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.agent{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+article.side{margin-top:clamp(56px,7vw,104px)}
+.side{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.flip{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.flip figure{order:2}
+.side img{width:100%;border-radius:8px;border:1px solid var(--rule)}
+figcaption{color:var(--soft);font-size:15px;line-height:1.45;margin-top:12px}
+.text dl{display:flex;flex-wrap:wrap;gap:16px 36px}
+.text dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;flex:1 1 150px}
+.text dd{margin:0;font:600 clamp(36px,3.6vw,48px)/1.1 "Reem Kufi",Figtree,sans-serif;color:var(--link)}
+.text dt{font-size:16px;line-height:1.35;color:var(--soft)}
+
+.chat{background:var(--chat-bg);color:#fff;border-radius:12px;padding:clamp(18px,2.4vw,32px)}
+.chat ol{list-style:none;padding:0}
+.chat li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center}
+.chat li+li{margin-top:20px;padding-top:20px;border-top:1px solid #ffffff40}
+.bubbles p{width:fit-content;max-width:94%;padding:9px 14px;border-radius:14px;color:#15183f;line-height:1.45}
+.bubbles .in{background:#fff;border-bottom-left-radius:3px}
+.bubbles .out{background:#ffe98f;border-bottom-right-radius:3px;margin:8px 0 0 auto;font-family:"Segoe UI","Noto Sans Arabic",Tahoma,sans-serif}
+.call code{color:var(--citron)}
+.call p{font-size:16px;line-height:1.45;margin-top:4px}
+.chat figcaption{color:#dfe2ff;margin-top:22px}
+
+.more{margin-top:clamp(56px,7vw,104px)}
+.list{list-style:none;padding:0;margin-top:18px;border-top:1px solid var(--rule)}
+.list li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr) minmax(0,.7fr);gap:6px 28px;padding-block:16px;margin:0;border-bottom:1px solid var(--rule);align-items:baseline}
+.list a{font-weight:600;font-size:18px}
+.list span{color:var(--soft);font-size:16px}
+
+/* Expérience, compétences, formation */
+.clay{background:var(--clay-bg)}
+.pale{background:var(--pale-bg)}
+.clay .meta,.pale .meta,.clay li::marker{color:var(--ink)}
+.jobs,.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.jobs .meta+*,.two .meta+*{margin-top:16px}
+.jobs p+ul{margin-top:10px}
+.two p+h3{margin-top:30px}
+.two h3+p:not(.meta){margin-top:8px}
+.skills{border-top:1px solid var(--rule)}
+.skills div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.3fr);gap:4px 28px;padding-block:18px;border-bottom:1px solid var(--rule);align-items:baseline}
+.skills dt{word-spacing:.14em;font:600 21px/1.25 "Reem Kufi",Figtree,sans-serif}
+.skills dd{margin:0}
+
+footer{background:var(--blue);color:#fff}
+footer h2{margin-bottom:14px}
+footer a{color:#fff}
+.mail{font:600 clamp(26px,4.6vw,56px)/1.2 "Reem Kufi",Figtree,sans-serif;max-width:none;margin-bottom:22px}
+.mail a{color:var(--citron)}
+
+@media(max-width:860px){
+  .agent,.side,.flip,.jobs,.two{grid-template-columns:minmax(0,1fr)}
+  .flip figure{order:0}
+}
+@media(max-width:640px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .intro{padding-block:26px 30px}
+  .scene{max-height:none;width:min(100%,420px);justify-self:center}
+  nav{column-gap:20px}
+  .chat li,.list li,.skills div{grid-template-columns:minmax(0,1fr)}
+  .chat li{gap:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
