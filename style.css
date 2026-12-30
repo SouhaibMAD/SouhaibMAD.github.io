@@ -101,7 +101,7 @@ figcaption{color:var(--soft);font-size:15px;line-height:1.45;margin-top:12px}
 .more{margin-top:clamp(56px,7vw,104px)}
 .list{list-style:none;padding:0;margin-top:18px;border-top:1px solid var(--rule)}
 .list li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr) minmax(0,.7fr);gap:6px 28px;padding-block:16px;margin:0;border-bottom:1px solid var(--rule);align-items:baseline}
-.list a{font-weight:600;font-size:18px}
+.list strong{font-weight:600;font-size:18px}
 .list span{color:var(--soft);font-size:16px}
 
 /* Expérience, compétences, formation */
@@ -112,8 +112,6 @@ figcaption{color:var(--soft);font-size:15px;line-height:1.45;margin-top:12px}
 .two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .jobs .meta+*,.two .meta+*{margin-top:16px}
 .jobs p+ul{margin-top:10px}
-.two p+h3{margin-top:30px}
-.two h3+p:not(.meta){margin-top:8px}
 .skills{border-top:1px solid var(--rule)}
 .skills div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.3fr);gap:4px 28px;padding-block:18px;border-bottom:1px solid var(--rule);align-items:baseline}
 .skills dt{word-spacing:.14em;font:600 21px/1.25 "Reem Kufi",Figtree,sans-serif}
